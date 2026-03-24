@@ -23,13 +23,13 @@ async function request(method: string, path: string, body?: unknown) {
 async function login() {
     // Register (idempotent — 409 if exists)
     await request('POST', '/auth/register', {
-        email: 'admin@phaseflag.dev',
+        email: 'admin@phaseflag.com',
         password: 'PhaseFlag2026!',
         username: 'admin',
         name: 'Admin',
     })
     const { data } = await request('POST', '/auth/login', {
-        email: 'admin@phaseflag.dev',
+        email: 'admin@phaseflag.com',
         password: 'PhaseFlag2026!',
     })
     ;(globalThis as any).__token = data.access_token || data.token

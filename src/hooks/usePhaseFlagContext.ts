@@ -53,7 +53,7 @@ export function PhaseFlagProvider({ children }: { children: ReactNode }) {
             },
         })
 
-        pfClient.init('admin@phaseflag.dev', 'PhaseFlag2026!').then(() => {
+        pfClient.init('admin@phaseflag.com', 'PhaseFlag2026!').then(() => {
             refresh()
         })
 
